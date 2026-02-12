@@ -376,7 +376,7 @@
             </div>
 
             <!-- Form -->
-            <form id="eject-form" class="p-5 sm:p-8 md:p-10 bg-white border-4 border-black shadow-brutal space-y-5 sm:space-y-6">
+            <form id="eject-form" action="https://formspree.io/f/xbdadnkn" method="POST" class="p-5 sm:p-8 md:p-10 bg-white border-4 border-black shadow-brutal space-y-5 sm:space-y-6">
                 
                 <!-- Display Selected Project -->
                 <div class="p-3 sm:p-4 bg-gray-100 border-4 border-black mb-6 sm:mb-8">
@@ -390,29 +390,29 @@
                 <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
                     <div class="space-y-2">
                         <label class="text-xs sm:text-sm font-black uppercase">Full Name</label>
-                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="John Doe" />
+                        <input required type="text" name="full_name" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="John Doe" />
                     </div>
                     <div class="space-y-2">
                         <label class="text-xs sm:text-sm font-black uppercase">College ID</label>
-                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="e.g. 210003xxxx" />
+                        <input required type="text" name="college_id" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="e.g. 210003xxxx" />
                     </div>
                 </div>
                 
                 <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
                     <div class="space-y-2">
                         <label class="text-xs sm:text-sm font-black uppercase">Branch / Specialization</label>
-                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="CSE, ECE, etc." />
+                        <input required type="text" name="branch" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="CSE, ECE, etc." />
                     </div>
                     <div class="space-y-2">
                         <label class="text-xs sm:text-sm font-black uppercase">Phone Number</label>
-                        <input required type="tel" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="+91 XXXXX XXXXX" />
+                        <input required type="tel" name="phone_number" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="+91 XXXXX XXXXX" />
                     </div>
                 </div>
 
                 <div class="space-y-2">
                     <label class="text-xs sm:text-sm font-black uppercase">Primary Interest</label>
                     <div class="relative">
-                        <select required class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all appearance-none rounded-none cursor-pointer">
+                        <select required name="primary_interest" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all appearance-none rounded-none cursor-pointer">
                             <option value="" disabled selected>Select your track...</option>
                             <option value="web">Web Development</option>
                             <option value="app">App Development</option>
@@ -426,7 +426,7 @@
 
                 <div class="space-y-2">
                     <label class="text-xs sm:text-sm font-black uppercase">Why should we select you?</label>
-                    <textarea required rows="4" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all resize-none" placeholder="Don't worry about being perfect. Tell us why you're excited to learn and build!"></textarea>
+                    <textarea required name="reason_for_selection" rows="4" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all resize-none" placeholder="Don't worry about being perfect. Tell us why you're excited to learn and build!"></textarea>
                 </div>
 
                 <button type="submit" class="w-full bg-black text-white font-black text-lg sm:text-xl px-6 py-4 sm:px-8 sm:py-5 border-4 border-black hover:bg-brutal-red hover:text-white shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all flex items-center justify-center gap-2 mt-6 sm:mt-8">
@@ -526,7 +526,7 @@
         const form = document.getElementById('eject-form');
         const successState = document.getElementById('success-state');
 
-        form.addEventListener('submit', (e) => {
+        form.addEventListener('submit', async (e) => {
             e.preventDefault();
             
             if (!selectedProject || formInput.value === "") {
@@ -537,16 +537,46 @@
                 return;
             }
 
-            // Simulate Form Submission API Call
-            form.classList.add('hidden');
-            document.querySelector('.mb-8.sm\\:mb-12.p-5').classList.add('hidden'); // hide friendly reminder
-            successState.classList.remove('hidden');
-            
-            // Re-render check icon inside success state just in case
+            // Prepare Form Data
+            const formData = new FormData(form);
+
+            // Change button state to indicate loading
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerHTML;
+            submitBtn.innerHTML = 'SENDING... <i data-lucide="loader" class="w-5 h-5 sm:w-6 sm:h-6 animate-spin"></i>';
             lucide.createIcons();
-            
-            // Scroll to success message
-            successState.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            try {
+                // Submit to Formspree via AJAX
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    // Success! Show Custom Success UI
+                    form.classList.add('hidden');
+                    document.querySelector('.mb-8.sm\\:mb-12.p-5').classList.add('hidden'); // hide friendly reminder
+                    successState.classList.remove('hidden');
+                    
+                    // Re-render check icon inside success state just in case
+                    lucide.createIcons();
+                    
+                    // Scroll to success message
+                    successState.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } else {
+                    alert("Oops! There was a problem submitting your application. Please try again.");
+                    submitBtn.innerHTML = originalBtnText;
+                    lucide.createIcons();
+                }
+            } catch (error) {
+                alert("Oops! A network error occurred. Please check your connection and try again.");
+                submitBtn.innerHTML = originalBtnText;
+                lucide.createIcons();
+            }
         });
     </script>
 </body>
