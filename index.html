@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eject Solutions x KL Radio | P1 Batch</title>
+    
+    <!-- Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brutal: {
+                            yellow: '#FFDE00',
+                            red: '#FF0000',
+                            bg: '#FFFFFF'
+                        }
+                    },
+                    boxShadow: {
+                        'brutal': '6px 6px 0px 0px rgba(0,0,0,1)',
+                        'brutal-sm': '4px 4px 0px 0px rgba(0,0,0,1)',
+                        'brutal-hover': '2px 2px 0px 0px rgba(0,0,0,1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #000;
+        }
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hide scrollbar for cleaner look in the vault if needed */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFFFFF;
+            border-left: 3px solid black;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: black;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brutal-red selection:text-white overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-brutal-bg border-b-4 border-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <img 
+                    src="https://i.ibb.co/hRwcPQBp/KL-RADIO-LOGO-1.png" 
+                    alt="KL Radio" 
+                    class="h-8 sm:h-10 md:h-12 object-contain"
+                />
+            </div>
+            <a href="#apply" class="hidden sm:flex items-center gap-2 bg-brutal-yellow text-black font-bold px-4 sm:px-6 py-2 border-2 border-black shadow-brutal-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all text-sm sm:text-base">
+                APPLY NOW <i data-lucide="zap" class="w-4 h-4"></i>
+            </a>
+            <a href="#apply" class="sm:hidden flex items-center gap-2 bg-brutal-yellow text-black font-bold px-3 py-2 border-2 border-black shadow-brutal-sm text-xs">
+                APPLY <i data-lucide="zap" class="w-3 h-3"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-28 pb-16 sm:pt-32 sm:pb-20 md:pt-48 md:pb-32 px-4 border-b-4 border-black bg-white">
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-2 border-2 border-black bg-brutal-yellow font-bold text-xs sm:text-sm mb-6 sm:mb-8 shadow-brutal-sm max-w-full">
+                <span class="w-2 h-2 sm:w-3 sm:h-3 bg-black rounded-full animate-pulse flex-shrink-0"></span>
+                <span class="truncate">P1 BATCH REGISTRATIONS OPEN</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter mb-6 uppercase leading-none break-words">
+                <span class="line-through text-gray-400 block mb-2 text-2xl sm:text-4xl md:text-5xl">PAPER CERTIFICATES</span>
+                Start Building <br class="hidden sm:block" />
+                <span class="bg-black text-white px-2 leading-tight inline-block mt-1 sm:mt-0">The Future.</span>
+            </h1>
+            
+            <p class="text-lg sm:text-xl md:text-2xl text-gray-800 mb-8 sm:mb-10 max-w-3xl mx-auto font-medium px-2 sm:px-0">
+                <strong>6 Months. Live Projects. The AI Revolution.</strong><br/>
+                This isn't a classroom. It’s an industry deployment. Stop chasing participation certificates and start building a verified career in Tech.
+            </p>
+            
+            <a href="#apply" class="inline-flex items-center justify-center gap-2 sm:gap-3 bg-brutal-red text-white font-bold text-lg sm:text-xl px-6 py-4 sm:px-10 sm:py-5 border-4 border-black shadow-brutal hover:bg-black hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all w-full sm:w-auto">
+                <i data-lucide="rocket" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                DEPLOY YOUR CAREER
+            </a>
+        </div>
+    </header>
+
+    <!-- The Reality Check -->
+    <section class="py-16 sm:py-24 bg-brutal-bg border-b-4 border-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+                <div class="text-center lg:text-left">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-black mb-4 sm:mb-6 uppercase leading-tight">
+                        Your Resume is Boring.<br/>
+                        <span class="bg-brutal-red text-white px-2 inline-block mt-1 sm:mt-0">Let’s Fix It.</span>
+                    </h2>
+                    <p class="text-lg sm:text-xl text-gray-700 font-medium mb-6 sm:mb-8">
+                        Recruiters don't care about "Participation Certificates." They care about <strong>PROOF</strong>. At Eject Solutions, we put you on live projects immediately.
+                    </p>
+                </div>
+                <div class="space-y-4 sm:space-y-6">
+                    <!-- Brutalist List Items -->
+                    <div class="flex flex-col sm:flex-row gap-4 p-5 sm:p-6 bg-white border-4 border-black shadow-brutal text-center sm:text-left items-center sm:items-start">
+                        <i data-lucide="x-octagon" class="text-brutal-red w-8 h-8 flex-shrink-0"></i>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-black uppercase">No Dummy Data.</h3>
+                            <p class="text-gray-700 font-medium text-sm sm:text-base mt-1">Work on real engines for real users.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 p-5 sm:p-6 bg-white border-4 border-black shadow-brutal text-center sm:text-left items-center sm:items-start">
+                        <i data-lucide="x-octagon" class="text-brutal-red w-8 h-8 flex-shrink-0"></i>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-black uppercase">No Fluff.</h3>
+                            <p class="text-gray-700 font-medium text-sm sm:text-base mt-1">2-Term Analysis to track your actual growth.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 p-5 sm:p-6 bg-brutal-yellow border-4 border-black shadow-brutal text-center sm:text-left items-center sm:items-start">
+                        <i data-lucide="check-circle-2" class="text-black w-8 h-8 flex-shrink-0"></i>
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-black uppercase">No Empty Promises.</h3>
+                            <p class="text-gray-900 font-medium text-sm sm:text-base mt-1">Get a Verified Experience Letter that proves you did the work.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Ecosystem -->
+    <section class="py-16 sm:py-24 bg-white border-b-4 border-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black uppercase mb-3 sm:mb-4 inline-block border-b-8 border-brutal-yellow">The Ecosystem</h2>
+                <p class="text-lg sm:text-2xl font-bold text-gray-600 mt-2 sm:mt-4">Three Pillars. One Mission.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Pillar 1 -->
+                <div class="p-6 sm:p-8 bg-brutal-bg border-4 border-black shadow-brutal relative overflow-hidden group hover:bg-brutal-red hover:text-white transition-colors">
+                    <i data-lucide="terminal" class="w-10 h-10 sm:w-12 sm:h-12 mb-4 sm:mb-6"></i>
+                    <div class="absolute top-2 right-4 sm:top-4 sm:right-4 text-5xl sm:text-6xl font-black text-black/10 group-hover:text-white/20 transition-colors">01</div>
+                    <h3 class="text-xl sm:text-2xl font-black uppercase mb-2 sm:mb-4">THE BUILD</h3>
+                    <p class="font-medium text-base sm:text-lg leading-snug">Work on real-world EdTech, MediaTech, and SaaS engines. No dummy projects.</p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="p-6 sm:p-8 bg-brutal-bg border-4 border-black shadow-brutal relative overflow-hidden group hover:bg-brutal-yellow hover:text-black transition-colors">
+                    <i data-lucide="shield-check" class="w-10 h-10 sm:w-12 sm:h-12 mb-4 sm:mb-6"></i>
+                    <div class="absolute top-2 right-4 sm:top-4 sm:right-4 text-5xl sm:text-6xl font-black text-black/10">02</div>
+                    <h3 class="text-xl sm:text-2xl font-black uppercase mb-2 sm:mb-4">THE PROOF</h3>
+                    <p class="font-medium text-base sm:text-lg leading-snug">We don't just give you a certificate. We generate a Digital Verified Profile that proves your code works.</p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="p-6 sm:p-8 bg-brutal-bg border-4 border-black shadow-brutal relative overflow-hidden group hover:bg-black hover:text-white transition-colors">
+                    <i data-lucide="globe" class="w-10 h-10 sm:w-12 sm:h-12 mb-4 sm:mb-6"></i>
+                    <div class="absolute top-2 right-4 sm:top-4 sm:right-4 text-5xl sm:text-6xl font-black text-black/10 group-hover:text-white/20 transition-colors">03</div>
+                    <h3 class="text-xl sm:text-2xl font-black uppercase mb-2 sm:mb-4">THE PATH</h3>
+                    <p class="font-medium text-base sm:text-lg leading-snug">Top performers unlock our 'Global Career Pathway'—exclusive mentorship for high-ROI careers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Live Project Vault (Interactive) -->
+    <section class="py-16 sm:py-24 bg-black text-white border-b-4 border-black" id="vault-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10 sm:mb-12 text-center lg:text-left">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black uppercase mb-3 sm:mb-4">The Live Project <span class="bg-brutal-yellow text-black px-2 inline-block mt-1 sm:mt-0">Vault</span></h2>
+                <p class="text-lg sm:text-xl md:text-2xl font-medium text-gray-300">Choose your mission. You will be assigned to one of these high-impact squads.</p>
+                <div class="mt-6 flex flex-col sm:flex-row items-center gap-2 bg-brutal-red text-white font-bold px-4 py-3 sm:py-2 border-2 border-white text-sm sm:text-base text-center sm:text-left w-full lg:w-max mx-auto lg:mx-0">
+                    <i data-lucide="mouse-pointer-click" class="w-5 h-5 flex-shrink-0"></i>
+                    <span>ACTION REQUIRED: SELECT EXACTLY ONE PROJECT BELOW</span>
+                </div>
+            </div>
+
+            <!-- Vault Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6" id="project-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card cursor-pointer p-5 sm:p-6 bg-zinc-900 border-4 border-zinc-700 hover:border-brutal-yellow transition-all flex flex-col group" data-title="The Verified Portfolio Generator" data-id="squad-1">
+                    <div class="flex justify-between items-start mb-3 sm:mb-4">
+                        <span class="bg-white text-black font-black px-2 py-1 text-xs sm:text-sm">SQUAD 1</span>
+                        <div class="status-indicator w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 border-white flex items-center justify-center flex-shrink-0"></div>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-black mb-1 sm:mb-2 uppercase">The "Verified" Portfolio Generator</h3>
+                    <div class="text-xs sm:text-sm font-bold text-brutal-yellow mb-3 sm:mb-4 uppercase">Ed-Tech & Automation</div>
+                    <p class="text-gray-400 font-medium text-xs sm:text-sm mb-4 flex-grow">Stop sending boring PDFs. Build the engine that automates professional portfolios using student milestones and hackathon ranks with QR verification.</p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t-2 border-zinc-700">
+                        <span class="text-[10px] sm:text-xs font-black text-gray-500 uppercase block mb-1 sm:mb-2">TECH STACK</span>
+                        <p class="font-bold text-xs sm:text-sm">Python, PDF Gen, LinkedIn API</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card cursor-pointer p-5 sm:p-6 bg-zinc-900 border-4 border-zinc-700 hover:border-brutal-yellow transition-all flex flex-col group" data-title="TrueRoute ROI & Scholarship Predictor" data-id="squad-2">
+                    <div class="flex justify-between items-start mb-3 sm:mb-4">
+                        <span class="bg-white text-black font-black px-2 py-1 text-xs sm:text-sm">SQUAD 2</span>
+                        <div class="status-indicator w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 border-white flex items-center justify-center flex-shrink-0"></div>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-black mb-1 sm:mb-2 uppercase">TrueRoute ROI & Predictor</h3>
+                    <div class="text-xs sm:text-sm font-bold text-brutal-red mb-3 sm:mb-4 uppercase">Fin-Tech & Global Data</div>
+                    <p class="text-gray-400 font-medium text-xs sm:text-sm mb-4 flex-grow">Build the "Lead Magnet" for global careers. A smart calculator where students input GPA to predict ROI and scholarship chances.</p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t-2 border-zinc-700">
+                        <span class="text-[10px] sm:text-xs font-black text-gray-500 uppercase block mb-1 sm:mb-2">TECH STACK</span>
+                        <p class="font-bold text-xs sm:text-sm">Data Viz, Predictive AI</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card cursor-pointer p-5 sm:p-6 bg-zinc-900 border-4 border-zinc-700 hover:border-brutal-yellow transition-all flex flex-col group" data-title="KL Radio Live-Battle Scoreboard" data-id="squad-3">
+                    <div class="flex justify-between items-start mb-3 sm:mb-4">
+                        <span class="bg-white text-black font-black px-2 py-1 text-xs sm:text-sm">SQUAD 3</span>
+                        <div class="status-indicator w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 border-white flex items-center justify-center flex-shrink-0"></div>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-black mb-1 sm:mb-2 uppercase">KL Radio 'Live-Battle' Scoreboard</h3>
+                    <div class="text-xs sm:text-sm font-bold text-white mb-3 sm:mb-4 uppercase">Media-Tech & Real-Time</div>
+                    <p class="text-gray-400 font-medium text-xs sm:text-sm mb-4 flex-grow">The central nervous system for campus events—a real-time, low-latency leaderboard projected on screens and shared live.</p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t-2 border-zinc-700">
+                        <span class="text-[10px] sm:text-xs font-black text-gray-500 uppercase block mb-1 sm:mb-2">TECH STACK</span>
+                        <p class="font-bold text-xs sm:text-sm">WebSockets, Firebase, APIs</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card cursor-pointer p-5 sm:p-6 bg-zinc-900 border-4 border-zinc-700 hover:border-brutal-yellow transition-all flex flex-col group" data-title="The Resume.IO Engine" data-id="squad-4">
+                    <div class="flex justify-between items-start mb-3 sm:mb-4">
+                        <span class="bg-white text-black font-black px-2 py-1 text-xs sm:text-sm">SQUAD 4</span>
+                        <div class="status-indicator w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 border-white flex items-center justify-center flex-shrink-0"></div>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-black mb-1 sm:mb-2 uppercase">The "Resume.IO" Engine</h3>
+                    <div class="text-xs sm:text-sm font-bold text-brutal-yellow mb-3 sm:mb-4 uppercase">SaaS & Utility (Universal)</div>
+                    <p class="text-gray-400 font-medium text-xs sm:text-sm mb-4 flex-grow">An "ATS-Proof" resume builder forcing the Harvard/IIT standard format with an integrated AI scorer to rate resumes against job descriptions.</p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t-2 border-zinc-700">
+                        <span class="text-[10px] sm:text-xs font-black text-gray-500 uppercase block mb-1 sm:mb-2">TECH STACK</span>
+                        <p class="font-bold text-xs sm:text-sm">React, LaTeX, OpenAI API</p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card cursor-pointer p-5 sm:p-6 bg-zinc-900 border-4 border-zinc-700 hover:border-brutal-yellow transition-all flex flex-col group" data-title="The Cold-Mail-Bot" data-id="squad-5">
+                    <div class="flex justify-between items-start mb-3 sm:mb-4">
+                        <span class="bg-white text-black font-black px-2 py-1 text-xs sm:text-sm">SQUAD 5</span>
+                        <div class="status-indicator w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 border-white flex items-center justify-center flex-shrink-0"></div>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-black mb-1 sm:mb-2 uppercase">The "Cold-Mail-Bot"</h3>
+                    <div class="text-xs sm:text-sm font-bold text-brutal-red mb-3 sm:mb-4 uppercase">Growth Hacking & Automation</div>
+                    <p class="text-gray-400 font-medium text-xs sm:text-sm mb-4 flex-grow">Automate the internship hunt. Build a tool that generates personalized cold emails to HRs based on LinkedIn profiles or company news.</p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t-2 border-zinc-700">
+                        <span class="text-[10px] sm:text-xs font-black text-gray-500 uppercase block mb-1 sm:mb-2">TECH STACK</span>
+                        <p class="font-bold text-xs sm:text-sm">Chrome Extension API, NLP</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- The Roadmap -->
+    <section class="py-16 sm:py-24 bg-white border-b-4 border-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black uppercase mb-3 sm:mb-4 inline-block border-b-8 border-brutal-red">The Roadmap</h2>
+                <p class="text-lg sm:text-xl font-bold text-gray-600 mt-2 sm:mt-4">How you go from Student to Verified Developer.</p>
+            </div>
+
+            <div class="space-y-6 sm:space-y-8 relative before:absolute before:inset-0 before:ml-6 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-1 before:bg-black">
+                
+                <!-- Phase 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-none border-4 border-black bg-brutal-yellow text-black shadow-brutal-sm shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="code" class="font-bold w-5 h-5 sm:w-6 sm:h-6"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] p-4 sm:p-6 bg-white border-4 border-black shadow-brutal">
+                        <div class="bg-black text-white inline-block px-2 py-1 font-black text-xs sm:text-sm mb-3 sm:mb-4">MONTHS 1-3</div>
+                        <h3 class="text-xl sm:text-2xl font-black uppercase mb-2 sm:mb-3">PHASE 1: THE BUILD</h3>
+                        <ul class="space-y-2 sm:space-y-3 font-medium text-sm sm:text-base">
+                            <li><strong>Focus:</strong> Logic, Backend, and Core Architecture.</li>
+                            <li><strong>The Event:</strong> Compete in "Prompt Wars" (AI Battle).</li>
+                            <li><strong>The Test:</strong> Pass Term Analysis 1 to proceed.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-none border-4 border-black bg-brutal-red text-white shadow-brutal-sm shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="layers" class="font-bold w-5 h-5 sm:w-6 sm:h-6"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] p-4 sm:p-6 bg-white border-4 border-black shadow-brutal">
+                        <div class="bg-black text-white inline-block px-2 py-1 font-black text-xs sm:text-sm mb-3 sm:mb-4">MONTHS 4-6</div>
+                        <h3 class="text-xl sm:text-2xl font-black uppercase mb-2 sm:mb-3">PHASE 2: THE DEPLOY</h3>
+                        <ul class="space-y-2 sm:space-y-3 font-medium text-sm sm:text-base">
+                            <li><strong>Focus:</strong> UI/UX, Optimization, and "Going Live."</li>
+                            <li><strong>The Event:</strong> The "On-Air Hackathon" – Broadcasted Live.</li>
+                            <li><strong>The Test:</strong> Pass Term Analysis 2.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Reward -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-none border-4 border-black bg-black text-white shadow-brutal-sm shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i data-lucide="trophy" class="font-bold w-5 h-5 sm:w-6 sm:h-6"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-3rem)] p-4 sm:p-6 bg-brutal-yellow border-4 border-black shadow-brutal">
+                        <div class="bg-white text-black border-2 border-black inline-block px-2 py-1 font-black text-xs sm:text-sm mb-3 sm:mb-4">THE REWARD 🏆</div>
+                        <ul class="space-y-2 sm:space-y-3 font-bold text-base sm:text-lg">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 mt-0.5 sm:mt-0"></i>
+                                <span class="leading-tight">Verified Experience Letter (Recruiter Ready).</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 mt-0.5 sm:mt-0"></i>
+                                <span class="leading-tight">Official Certification from Eject Solutions.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="check" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 mt-0.5 sm:mt-0"></i>
+                                <span class="leading-tight">Prize Money for Top Performers.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply" class="py-16 sm:py-24 bg-brutal-bg border-b-4 border-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 sm:mb-12">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-black mb-3 sm:mb-4 uppercase leading-tight">Ready to <span class="bg-brutal-red text-white px-2 inline-block mt-1 sm:mt-0">Deploy?</span></h2>
+                <p class="text-xl sm:text-2xl font-bold text-gray-700">Lock in your details below.</p>
+            </div>
+
+            <!-- Friendly Selection Criteria -->
+            <div class="mb-8 sm:mb-12 p-5 sm:p-8 bg-brutal-yellow border-4 border-black shadow-brutal">
+                <div class="flex items-center sm:items-start gap-4 flex-col sm:flex-row text-center sm:text-left">
+                    <div class="bg-white p-3 border-4 border-black shadow-brutal-sm flex-shrink-0">
+                        <i data-lucide="heart-handshake" class="w-6 h-6 sm:w-8 sm:h-8 text-brutal-red"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl sm:text-2xl font-black uppercase mb-2 text-black leading-tight">🌟 Friendly Reminder: Passion > Perfection</h4>
+                        <p class="text-base sm:text-lg font-medium text-gray-900 leading-relaxed mb-2">
+                            <strong>No experience? No problem. Low grades? We don't care.</strong> 
+                        </p>
+                        <p class="text-sm sm:text-base text-gray-800 font-medium leading-relaxed">
+                            We aren't looking for students who already know everything. We are looking for students who are hungry to learn, curious to build, and ready to put in the effort. If you have the drive to start fresh and build something cool, <strong>you belong here</strong>. Fill out the "Why should we select you?" honestly. Show us your spark!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <form id="eject-form" class="p-5 sm:p-8 md:p-10 bg-white border-4 border-black shadow-brutal space-y-5 sm:space-y-6">
+                
+                <!-- Display Selected Project -->
+                <div class="p-3 sm:p-4 bg-gray-100 border-4 border-black mb-6 sm:mb-8">
+                    <label class="block text-xs sm:text-sm font-black uppercase mb-2">Your Mission (Selected Project)</label>
+                    <input type="text" id="form-selected-project" name="project" readonly required 
+                           class="w-full bg-transparent text-lg sm:text-xl font-bold text-black focus:outline-none cursor-not-allowed truncate" 
+                           placeholder="Select a project from the Vault ☝️">
+                    <p class="text-xs sm:text-sm font-bold text-brutal-red mt-2 hidden" id="project-error">⚠️ You must select ONE project from the Live Project Vault before applying.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
+                    <div class="space-y-2">
+                        <label class="text-xs sm:text-sm font-black uppercase">Full Name</label>
+                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="John Doe" />
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs sm:text-sm font-black uppercase">College ID</label>
+                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="e.g. 210003xxxx" />
+                    </div>
+                </div>
+                
+                <div class="grid sm:grid-cols-2 gap-5 sm:gap-6">
+                    <div class="space-y-2">
+                        <label class="text-xs sm:text-sm font-black uppercase">Branch / Specialization</label>
+                        <input required type="text" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="CSE, ECE, etc." />
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs sm:text-sm font-black uppercase">Phone Number</label>
+                        <input required type="tel" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all" placeholder="+91 XXXXX XXXXX" />
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-xs sm:text-sm font-black uppercase">Primary Interest</label>
+                    <div class="relative">
+                        <select required class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all appearance-none rounded-none cursor-pointer">
+                            <option value="" disabled selected>Select your track...</option>
+                            <option value="web">Web Development</option>
+                            <option value="app">App Development</option>
+                            <option value="ai">Artificial Intelligence / AI</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 sm:px-4 border-l-4 border-black bg-brutal-bg">
+                            <i data-lucide="chevron-down" class="w-4 h-4 text-black"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-xs sm:text-sm font-black uppercase">Why should we select you?</label>
+                    <textarea required rows="4" class="w-full bg-white border-4 border-black px-3 py-3 sm:px-4 sm:py-3 font-medium text-sm sm:text-base focus:outline-none focus:border-brutal-red focus:shadow-brutal-sm transition-all resize-none" placeholder="Don't worry about being perfect. Tell us why you're excited to learn and build!"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-black text-white font-black text-lg sm:text-xl px-6 py-4 sm:px-8 sm:py-5 border-4 border-black hover:bg-brutal-red hover:text-white shadow-brutal hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-brutal-hover transition-all flex items-center justify-center gap-2 mt-6 sm:mt-8">
+                    SUBMIT APPLICATION <i data-lucide="arrow-right" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                </button>
+            </form>
+
+            <!-- Success State (Hidden by default) -->
+            <div id="success-state" class="hidden p-8 sm:p-12 bg-white border-4 border-black shadow-brutal text-center">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 bg-brutal-yellow border-4 border-black flex items-center justify-center mx-auto mb-5 sm:mb-6 shadow-brutal-sm">
+                    <i data-lucide="check" class="w-8 h-8 sm:w-10 sm:h-10 text-black"></i>
+                </div>
+                <h3 class="text-3xl sm:text-4xl font-black uppercase mb-3 sm:mb-4">Application Secured!</h3>
+                <p class="text-base sm:text-xl font-medium text-gray-700">We've received your request to join the P1 Batch. Keep an eye on your inbox, future builder.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10 sm:py-12 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6 sm:gap-8">
+            <div class="flex flex-col items-center sm:items-start">
+                <img 
+                    src="https://i.ibb.co/hRwcPQBp/KL-RADIO-LOGO-1.png" 
+                    alt="KL Radio" 
+                    class="h-8 sm:h-10 mb-4 opacity-100"
+                />
+                <p class="text-gray-400 text-xs sm:text-sm max-w-md font-medium text-center sm:text-left">
+                    Disclaimer: This program is an industry-readiness internship focused on skill development and project experience. Completion of the program provides certification and verified portfolio status but does not guarantee employment.
+                </p>
+            </div>
+            <div class="text-brutal-yellow font-black uppercase text-xs sm:text-sm border-2 border-brutal-yellow px-4 py-2 whitespace-nowrap">
+                © <script>document.write(new Date().getFullYear())</script> Eject Solutions
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Project Selection Logic
+        const projectCards = document.querySelectorAll('.project-card');
+        const formInput = document.getElementById('form-selected-project');
+        const projectError = document.getElementById('project-error');
+        let selectedProject = null;
+
+        projectCards.forEach(card => {
+            card.addEventListener('click', () => {
+                // Clear previous selections visually
+                projectCards.forEach(c => {
+                    c.classList.remove('bg-brutal-yellow', 'text-black');
+                    c.classList.add('bg-zinc-900', 'text-white');
+                    c.classList.remove('border-white');
+                    c.classList.add('border-zinc-700');
+                    
+                    // Reset indicator
+                    const indicator = c.querySelector('.status-indicator');
+                    indicator.innerHTML = '';
+                    indicator.classList.remove('bg-black', 'border-black');
+                    indicator.classList.add('border-white');
+                    
+                    // Reset badge color
+                    const badge = c.querySelector('span');
+                    badge.classList.remove('bg-black', 'text-brutal-yellow');
+                    badge.classList.add('bg-white', 'text-black');
+                });
+
+                // Set new selection visually
+                card.classList.remove('bg-zinc-900', 'text-white', 'border-zinc-700');
+                card.classList.add('bg-brutal-yellow', 'text-black', 'border-white');
+
+                // Update indicator
+                const activeIndicator = card.querySelector('.status-indicator');
+                activeIndicator.classList.remove('border-white');
+                activeIndicator.classList.add('bg-black', 'border-black');
+                activeIndicator.innerHTML = '<i data-lucide="check" class="w-4 h-4 text-white"></i>';
+                lucide.createIcons(); // Re-render icon
+
+                // Update badge color
+                const activeBadge = card.querySelector('span');
+                activeBadge.classList.remove('bg-white', 'text-black');
+                activeBadge.classList.add('bg-black', 'text-brutal-yellow');
+
+                // Update Form State
+                selectedProject = card.getAttribute('data-title');
+                formInput.value = selectedProject;
+                formInput.classList.remove('text-black', 'text-red-600');
+                formInput.classList.add('text-black', 'bg-brutal-yellow', 'border-2', 'border-black', 'px-3', 'py-2');
+                projectError.classList.add('hidden');
+            });
+        });
+
+        // Form Submission Logic
+        const form = document.getElementById('eject-form');
+        const successState = document.getElementById('success-state');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            if (!selectedProject || formInput.value === "") {
+                projectError.classList.remove('hidden');
+                formInput.classList.add('text-brutal-red');
+                // Scroll slightly up so they can see the vault if needed, or to the error directly
+                document.getElementById('vault-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                return;
+            }
+
+            // Simulate Form Submission API Call
+            form.classList.add('hidden');
+            document.querySelector('.mb-8.sm\\:mb-12.p-5').classList.add('hidden'); // hide friendly reminder
+            successState.classList.remove('hidden');
+            
+            // Re-render check icon inside success state just in case
+            lucide.createIcons();
+            
+            // Scroll to success message
+            successState.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    </script>
+</body>
+</html>
